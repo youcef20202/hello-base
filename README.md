@@ -1,2 +1,4 @@
-# hello-base
-My first commit for Base verification 🚀
+# Hello Base ⚡🚀
+This is my first GitHub commit!
+WAGMI on Base!
+
